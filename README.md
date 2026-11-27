@@ -2,6 +2,10 @@
 
 Shooter naval 2D para navegador, desenvolvido com React, TypeScript e PixiJS. Pilote um navio, desvie de ilhas e enfrente Chasers e Shooters. Ranking e histórico utilizam APIs simuladas pelo MSW.
 
+**## Demo online**
+
+[Jogar Tideline](https://tiideline-arcade.vercel.app/)
+
 ## Requisitos
 
 - Node.js 20.19+ ou 22.12+
