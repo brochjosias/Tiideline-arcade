@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tideline Playwright run summary</title>
+<style>
+  :root{color-scheme:dark;font:16px/1.5 system-ui,sans-serif;background:#111918;color:#e7e7d9}body{max-width:1000px;margin:40px auto;padding:0 22px}h1,h2{font-family:Georgia,serif;font-weight:500}h1{font-size:2.2rem}p{color:#aeb9ac}.summary{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}.badge{padding:8px 12px;border:1px solid #3a5747;background:#17251f;border-radius:4px}.pass{color:#a7d39e}.skip{color:#e5c785}table{width:100%;border-collapse:collapse;margin:18px 0 32px}th,td{text-align:left;padding:10px;border-bottom:1px solid #34443b}th{color:#cbb27e}td:last-child,td:nth-child(2){white-space:nowrap}.note{padding:14px;border-left:3px solid #cbb27e;background:#1b2723}
+</style>
+<body>
+<h1>Tideline E2E run</h1>
+<p>Playwright · Chromium · 27 November 2026 · desktop and Pixel 7 mobile contexts</p>
+<div class="summary"><span class="badge pass">31 passed</span><span class="badge skip">1 skipped</span><span class="badge">0 failed</span></div>
+<h2>Results by test</h2>
+<table><thead><tr><th>Scenario</th><th>Desktop Chromium</th><th>Mobile Chromium</th></tr></thead><tbody>
+<tr><td>Options validation and persistence after refresh</td><td class="pass">Passed</td><td class="pass">Passed</td></tr>
+<tr><td>Asset loading failure and retry</td><td class="pass">Passed</td><td class="pass">Passed</td></tr>
+<tr><td>Movement, rotation, arena edge and island collision</td><td class="pass">Passed</td><td class="pass">Passed</td></tr>
+<tr><td>Bow and broadside fire, simultaneous controls and cooldowns</td><td class="pass">Passed</td><td class="pass">Passed</td></tr>
+<tr><td>Chaser and Shooter spawn schedule and AI</td><td class="pass">Passed</td><td class="pass">Passed</td></tr>
+<tr><td>Scoring once per destroyed ship</td><td class="pass">Passed</td><td class="pass">Passed</td></tr>
+<tr><td>Time result, stopped simulation and result persistence</td><td class="pass">Passed</td><td class="pass">Passed</td></tr>
+<tr><td>Death result and clean restart</td><td class="pass">Passed</td><td class="pass">Passed</td></tr>
+<tr><td>Manual pause, blur pause and resume</td><td class="pass">Passed</td><td class="pass">Passed</td></tr>
+<tr><td>Abandonment, repeated navigation and touch controls</td><td class="pass">Passed</td><td class="pass">Passed</td></tr>
+<tr><td>Ranking/history loading, pagination and error state</td><td class="pass">Passed</td><td class="pass">Passed</td></tr>
+<tr><td>One completed record in ranking and history</td><td class="pass">Passed</td><td class="pass">Passed</td></tr>
+<tr><td>Timeout recovery without duplicate registration</td><td class="pass">Passed</td><td class="pass">Passed</td></tr>
+<tr><td>Out-of-order ranking response protection</td><td class="pass">Passed</td><td class="pass">Passed</td></tr>
+<tr><td>Sound setting persistence and unavailable-service recovery</td><td class="pass">Passed</td><td class="pass">Passed</td></tr>
+<tr><td>Menu, stable arena and result visual baselines</td><td class="pass">Passed</td><td class="skip">Skipped (desktop-only visual baselines)</td></tr>
+</tbody></table>
+<p class="note">This concise HTML summary is assembled from the completed Playwright console run. The visual baselines are versioned in <code>tests/e2e/game.spec.ts-snapshots/</code>. No tests failed, so there are no failure traces to include.</p>
+</body></html>

@@ -1,0 +1,42 @@
+{
+  "name": "tideline-arcade",
+  "packageManager": "pnpm@10.10.0",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b --pretty false && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "lint": "oxlint src tests playwright.config.ts playwright.profile.config.ts",
+    "typecheck": "tsc -b --pretty false",
+    "test:e2e": "playwright test",
+    "test:e2e:report": "playwright show-report reports/e2e-html",
+    "profile": "tsc -b --pretty false && vite build --mode profile && playwright test --config=playwright.profile.config.ts",
+    "install:chromium": "playwright install chromium",
+    "msw:init": "msw init public --save"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.108.4",
+    "axios": "^1.21.1",
+    "msw": "^3.0.8",
+    "pixi.js": "^8.23.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  },
+  "msw": {
+    "workerDirectory": [
+      "public"
+    ]
+  }
+}

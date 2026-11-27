@@ -1,0 +1,59 @@
+{
+  "generatedAt": "2026-11-27T13:04:42.498Z",
+  "build": "Vite optimized production preview",
+  "browser": "Chromium 159.0.8154.6",
+  "operatingSystem": "Windows_NT 10.0.26200 (x64)",
+  "cpu": "AMD Ryzen 7 5825U with Radeon Graphics         ",
+  "logicalCores": 16,
+  "totalMemoryBytes": 33720475648,
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "deviceScaleFactor": 1
+  },
+  "match": {
+    "durationSeconds": 180,
+    "spawnIntervalSeconds": 30,
+    "profilingPlayerHealth": 1000000,
+    "observedSeconds": 183.54
+  },
+  "frames": {
+    "count": 3118,
+    "averageFps": 16.99,
+    "p95FrameIntervalMs": 66.7,
+    "targetFps": 60,
+    "targetMet": false
+  },
+  "entities": {
+    "sampleCount": 35,
+    "maximumObserved": 6,
+    "averageObserved": 2.8
+  },
+  "memoryCycles": [
+    {
+      "cycle": 1,
+      "heapUsedBytes": 6897948
+    },
+    {
+      "cycle": 2,
+      "heapUsedBytes": 7212576
+    },
+    {
+      "cycle": 3,
+      "heapUsedBytes": 7352436
+    },
+    {
+      "cycle": 4,
+      "heapUsedBytes": 7442172
+    },
+    {
+      "cycle": 5,
+      "heapUsedBytes": 7599812
+    }
+  ],
+  "memory": {
+    "postGcHeapGrowthBytes": 701864,
+    "monotonicAcrossFiveSamples": true
+  },
+  "limitations": "The 60 FPS target was not met in this headless Chromium run (16.99 average FPS); profile GPU/compositor details and repeat in the target interactive environment before drawing a general device-performance conclusion. Single local reference machine and Chromium build; the profiling URL raises player health to 1,000,000 only to keep the 180-second simulation alive. RAF timing includes browser scheduling and compositor effects. Heap values are post-GC JavaScript heap, not total GPU/process memory. Entity counts are sampled once per five seconds. Post-GC heap increased monotonically by 701,864 bytes over five short cycles; this does not prove a leak, but no plateau was observed and longer profiling is warranted."
+}

@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-27",
+  "runner": "Playwright 1.65.1",
+  "browsers": ["Chromium desktop 1440x1000", "Chromium mobile Pixel 7"],
+  "summary": { "passed": 31, "skipped": 1, "failed": 0, "total": 32 },
+  "visualBaselines": "tests/e2e/game.spec.ts-snapshots/",
+  "failureTraces": "None generated because the run had no failures.",
+  "report": "reports/e2e-html/index.html"
+}
