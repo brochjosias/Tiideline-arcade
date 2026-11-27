@@ -1,4 +1,4 @@
-# Tideline — Arcade Fleet Command
+# Tideline - Arcade Fleet Command
 
 Shooter naval 2D para navegador, desenvolvido com React, TypeScript e PixiJS. Pilote um navio, desvie de ilhas e enfrente Chasers e Shooters. Ranking e histórico utilizam APIs simuladas pelo MSW.
 
